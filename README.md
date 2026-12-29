@@ -118,7 +118,7 @@ test('renders a heading', () => {
 | Package     | Supported range |
 | ----------- | :-------------: |
 | `vue`       |     `>=3.4`     |
-| `poku`      |    `>=4.1.0`    |
+| `poku`      |    `>=4.6.0`    |
 | `happy-dom` |     `>=20`      |
 | `jsdom`     |     `>=22`      |
 
