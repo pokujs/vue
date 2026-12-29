@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/pokujs/vue/compare/vue-v1.1.1...vue-v2.0.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* The adapter now requires Poku 4.6.0 or later.
+
+### Features
+
+* use DOM 2 for assertion formatting and polling ([#12](https://github.com/pokujs/vue/issues/12)) ([fa90ca6](https://github.com/pokujs/vue/commit/fa90ca6ea665cc255bb64024f6694c7ad3beed35))
+
 ## [1.1.1](https://github.com/pokujs/vue/compare/vue-v1.1.0...vue-v1.1.1) (2026-10-22)
 
 
