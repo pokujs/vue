@@ -25,13 +25,16 @@ Enjoying **Poku**? [Give him a star to show your support](https://github.com/wel
 
 ### Install
 
+Start in a Vue project with `vue` installed. On Node.js, install `tsx` in
+the project root. The plugin loads it in both isolation modes.
+
 <table>
 <tr>
 <td width="225">
 
 ```bash
 # Node.js
-npm i -D @pokujs/vue
+npm i -D poku tsx @pokujs/vue
 ```
 
 </td>
@@ -80,6 +83,8 @@ npm i -D jsdom
 
 ### Enable the Plugin
 
+These examples use ES modules (`"type": "module"` in `package.json`).
+
 ```js
 // poku.config.js
 import { vueTestingPlugin } from '@pokujs/vue/plugin';
@@ -96,18 +101,22 @@ export default defineConfig({
 
 ### Write Tests
 
-```tsx
-// tests/my-component.test.tsx
+```ts
+// tests/my-component.test.ts
 import { cleanup, render, screen } from '@pokujs/vue';
 import { afterEach, assert, test } from 'poku';
+import { h } from 'vue';
 
 afterEach(cleanup);
 
 test('renders a heading', () => {
-  render(<h1>Hello</h1>);
+  render(h('h1', 'Hello'));
   assert.strictEqual(screen.getByRole('heading').textContent, 'Hello');
 });
 ```
+
+Run `npx poku tests`. This example does not require JSX configuration.
+You can also import a `.vue` component and pass it to `render` with its props.
 
 ---
 
